@@ -18,12 +18,14 @@
 
 ## **використання**
 
-`$ python ch_command_v10_utf.py <режим>` <br>
+`$ python3 ch_serial3.py <режим>` <br>
 наприклад: <br>
-`$ python ch_command_v10_utf.py n 1 auto` <br>
+`$ python3 ch_serial3.py n 1 auto` <br>
 тобто нормальный мод, 1-а швидкість, байпас - авто <br>
+перевірка поточного статусу: <br>
+`$ python3 ch_serial3.py status` <br>
 всі доступні режими можна подивитися так: <br>
-`$ python ch_command_v10_utf.py help` <br>
+`$ python3 ch_serial3.py help` <br>
 
 ## **ps**
 
